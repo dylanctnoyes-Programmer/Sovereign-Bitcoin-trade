@@ -1,0 +1,6 @@
+{
+  "name": "Sovereign Trade — sBTC Exchange",
+  "description": "Decentraal handelsplatform voor sBTC, wEURC, wUSDT, wUSDC, ETH en Credits op Sovereign Chain (Chain ID 1010).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
